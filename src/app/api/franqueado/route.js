@@ -23,7 +23,7 @@ export async function GET() {
 
     const id_sessao = await sessao.json()
 
-    const franqueado = await fetch(`https://sl-dcs.datacore.com.br/b1s/v1/Users?$select=UserCode,U_Franqueado,U_ID_PN&$filter=UserCode eq '${usuario_ativa}'`, {
+    const franqueado = await fetch(`https://sl01-dcs.datacore.com.br:24131/b1s/v1/Users?$select=UserCode,U_Franqueado,U_ID_PN&$filter=UserCode eq '${usuario_ativa}'`, {
         method: "GET",
         headers: { "Cookie": `B1SESSION=${id_sessao.SessionId}; ROUTEID` },
         cache: 'no-store'
