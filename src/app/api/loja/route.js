@@ -32,6 +32,6 @@ async function alimentarLista(lista, url) {
 }
 
 export async function GET() {
-    const retorno = await alimentarLista([], `SQLQueries('Lojas')/List`);
+    const retorno = await alimentarLista([], `U_LOJAS`);
     return NextResponse.json(retorno);
 }
